@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mis XV 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(to bottom, #ffc0cb, #ffe4e1);
+      text-align: center;
+      color: #fff;
+    }
+
+    .card {
+      margin: 80px auto;
+      padding: 40px;
+      width: 320px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      animation: aparecer 1.5s ease;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 20px;
+      background-color: #ff4d6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #ff1e4d;
+    }
+
+    @keyframes aparecer {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Mis 15 💖</h1>
+    <p>Estás invitado/a a una noche inolvidable ✨</p>
+
+    <p><b>Fecha:</b> 18 de Abril</p>
+    <p><b>Hora:</b> 21:00 hs</p>
+    <p><b>Lugar:</b> (poné el salón)</p>
+
+    <p style="margin-top:20px;">
+      Confirmar asistencia al:<br>
+      📞 <b>+54 11 8036-0101</b>
+    </p>
+
+    <button class="btn" onclick="confirmar()">Confirmar asistencia</button>
+  </div>
+
+  <script>
+    function confirmar() {
+      alert("Gracias por confirmar 💖");
+    }
+  </script>
+
+</body>
+</html>
